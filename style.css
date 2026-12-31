@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fc;
+    color: #26334a;
+}
+
+/* Header */
+
+header {
+    background: #142b52;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #58d5e8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #58d5e8;
+}
+
+/* Home section */
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(135deg, #142b52, #2676b9);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #58d5e8;
+    color: #142b52;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* General sections */
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #142b52;
+}
+
+/* Courses */
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.course {
+    background: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.course:hover {
+    transform: translateY(-8px);
+}
+
+.course h3 {
+    color: #2676b9;
+    margin-bottom: 15px;
+}
+
+.course p {
+    line-height: 1.6;
+}
+
+/* About and assignments */
+
+#assignments,
+#about {
+    line-height: 1.8;
+}
+
+/* Login */
+
+#login form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccd4e0;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background: #2676b9;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #142b52;
+}
+
+/* Footer */
+
+footer {
+    background: #142b52;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero {
+        padding: 90px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .course {
+        width: 100%;
+    }
+}
