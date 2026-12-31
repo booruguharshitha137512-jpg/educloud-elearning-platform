@@ -41,6 +41,19 @@ function studentLogin(event) {
         alert("Welcome to EduCloud! Login demo successful.");
     }
 }
+// Student Login Function
+function loginStudent(event) {
+    event.preventDefault();
+
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    if (email && password) {
+        alert("Welcome to EduCloud!");
+    } else {
+        alert("Please enter your details!");
+    }
+}
 
 // Connect login form
 const loginForm = document.querySelector("#login form");
