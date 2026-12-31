@@ -193,6 +193,57 @@ footer {
     .hero h1 {
         font-size: 32px;
     }
+    /* Student Dashboard Progress */
+progress {
+    width: 100%;
+    height: 15px;
+    margin: 10px 0;
+    accent-color: #2676b9;
+}
+
+/* Textarea Styling */
+textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccd4e0;
+    border-radius: 6px;
+    font-size: 16px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+/* Select Course Styling */
+select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccd4e0;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* New Sections */
+#dashboard,
+#feedback,
+#notifications,
+#contact {
+    background: #eef3fa;
+}
+
+/* Form Button */
+form button {
+    margin-top: 10px;
+    width: 100%;
+}
 
     .course {
         width: 100%;
