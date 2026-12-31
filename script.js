@@ -90,6 +90,22 @@ if (enrollmentForm) {
         enrollmentForm.reset();
     });
 }
+// Student Feedback
+const feedbackForm = document.getElementById("feedbackForm");
+
+if (feedbackForm) {
+    feedbackForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("feedbackName").value;
+        const feedback = document.getElementById("feedbackText").value;
+
+        document.getElementById("feedbackMessage").textContent =
+            "Thank you, " + name + ", for your feedback!";
+
+        feedbackForm.reset();
+    });
+}
 // Connect login form
 const loginForm = document.querySelector("#login form");
 
