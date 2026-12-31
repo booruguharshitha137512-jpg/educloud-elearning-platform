@@ -58,10 +58,37 @@
         <button type="submit">Login</button>
     </form>
 </section>
+    <!-- Assignment Submission Section -->
 <section id="assignments">
-    <h2>Assignments</h2>
-    <p>Manage and access your learning assignments.</p>
+    <h2>Assignment Submission</h2>
+    <p>Upload your completed assignments here.</p>
+
+    <form id="assignmentForm">
+
+        <input type="text"
+               id="studentName"
+               placeholder="Enter your name"
+               required>
+
+        <input type="text"
+               id="assignmentTitle"
+               placeholder="Enter assignment title"
+               required>
+
+        <label for="assignmentFile">Choose Assignment File:</label>
+
+        <input type="file"
+               id="assignmentFile"
+               accept=".pdf,.doc,.docx,.ppt,.pptx"
+               required>
+
+        <button type="submit">Submit Assignment</button>
+
+    </form>
+
+    <p id="assignmentMessage"></p>
 </section>
+
 
 <section id="about">
     <h2>About EduCloud</h2>
