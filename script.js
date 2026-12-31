@@ -54,7 +54,26 @@ function loginStudent(event) {
         alert("Please enter your details!");
     }
 }
+const assignmentForm = document.getElementById("assignmentForm");
 
+if (assignmentForm) {
+    assignmentForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const file = document.getElementById("assignmentFile").files[0];
+        const message = document.getElementById("assignmentMessage");
+
+        if (!file) {
+            message.textContent = "Please select a file.";
+            return;
+        }
+
+        message.textContent =
+            "Assignment selected successfully! Cloud upload will be enabled after GCP integration.";
+
+        assignmentForm.reset();
+    });
+}
 // Connect login form
 const loginForm = document.querySelector("#login form");
 
