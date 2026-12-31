@@ -67,12 +67,27 @@
 <section id="login">
     <h2>Student Login</h2>
     <form>
-        <input type="email" placeholder="Enter your email" required>
-        <input type="password" placeholder="Enter your password" required>
+       <section id="login">
+    <h2>Student Login</h2>
+
+    <form onsubmit="loginStudent(event)">
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            required
+        >
+
         <button type="submit">Login</button>
     </form>
 </section>
-
 <footer>
     <p>© 2026 EduCloud E-Learning Platform</p>
     <p>Learn • Grow • Succeed</p>
