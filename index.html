@@ -78,14 +78,36 @@
     <p id="enrollmentMessage"></p>
 </div>
 </section>
-<section id="login">
-    <h2>Student Login</h2>
-    <form>
-        <input type="email" placeholder="Enter email">
-        <input type="password" placeholder="Enter password">
-        <button type="submit">Login</button>
-    </form>
+    <!-- Video Lessons Section -->
+<section id="videos">
+    <h2>Online Video Lessons</h2>
+
+    <div class="course-container">
+
+        <div class="course">
+            <h3>Python Programming</h3>
+            <p>Learn Python through video lessons.</p>
+            <a href="https://www.youtube.com/results?search_query=python+programming+tutorial"
+               target="_blank" class="btn">Watch Videos</a>
+        </div>
+
+        <div class="course">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS and JavaScript.</p>
+            <a href="https://www.youtube.com/results?search_query=web+development+tutorial"
+               target="_blank" class="btn">Watch Videos</a>
+        </div>
+
+        <div class="course">
+            <h3>Cloud Computing</h3>
+            <p>Understand cloud computing concepts.</p>
+            <a href="https://www.youtube.com/results?search_query=cloud+computing+tutorial"
+               target="_blank" class="btn">Watch Videos</a>
+        </div>
+
+    </div>
 </section>
+
     <!-- Assignment Submission Section -->
 <section id="assignments">
     <h2>Assignment Submission</h2>
@@ -232,28 +254,24 @@
 
     <p id="contactResponse"></p>
 </section>
+<!-- Student Login Section -->
 <section id="login">
-    <h2>Student Login</h2>
-    <form>
-       <section id="login">
     <h2>Student Login</h2>
 
     <form onsubmit="loginStudent(event)">
-        <input
-            type="email"
-            id="email"
-            placeholder="Enter your email"
-            required
-        >
 
-        <input
-            type="password"
-            id="password"
-            placeholder="Enter your password"
-            required
-        >
+        <input type="email"
+               id="email"
+               placeholder="Enter your email"
+               required>
+
+        <input type="password"
+               id="password"
+               placeholder="Enter your password"
+               required>
 
         <button type="submit">Login</button>
+
     </form>
 </section>
 <footer>
