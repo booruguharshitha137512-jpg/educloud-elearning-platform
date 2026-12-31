@@ -74,6 +74,22 @@ if (assignmentForm) {
         assignmentForm.reset();
     });
 }
+// Course Enrollment
+const enrollmentForm = document.getElementById("enrollmentForm");
+
+if (enrollmentForm) {
+    enrollmentForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("enrollName").value;
+        const course = document.getElementById("courseName").value;
+
+        document.getElementById("enrollmentMessage").textContent =
+            name + ", you have selected " + course + " successfully!";
+
+        enrollmentForm.reset();
+    });
+}
 // Connect login form
 const loginForm = document.querySelector("#login form");
 
