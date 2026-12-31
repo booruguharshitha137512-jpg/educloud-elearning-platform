@@ -106,6 +106,21 @@ if (feedbackForm) {
         feedbackForm.reset();
     });
 }
+// Contact Us Form
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("contactName").value;
+
+        document.getElementById("contactResponse").textContent =
+            "Thank you, " + name + "! Your message has been received.";
+
+        contactForm.reset();
+    });
+}
 // Connect login form
 const loginForm = document.querySelector("#login form");
 
